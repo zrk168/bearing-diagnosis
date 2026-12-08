@@ -145,7 +145,7 @@ class CWRUDataset(Dataset):
 
                 sig_key = None
                 for k in valid_keys:
-                    if "time" in k.lower():
+                    if "DE_time" in k.lower():
                         sig_key = k
                         break
 
